@@ -1,0 +1,21 @@
+# Engineering Playbook
+
+> Amazon EKS 기반 인프라, Agentic AI 플랫폼, AI/ML 워크플로우, 보안, 자동화된 운영에 대한 실전 엔지니어링 가이드
+
+This is the root llms.txt for devfloor9.github.io, following the llmstxt.org convention. The documentation is hosted under the /engineering-playbook/ path. The canonical, auto-generated index and full text are linked below.
+
+## Canonical Index
+
+- [Full documentation index (llms.txt)](https://devfloor9.github.io/engineering-playbook/llms.txt): 전체 문서 인덱스 — 카테고리별 링크·요약 (배포 시 자동 갱신)
+- [Full text (llms-full.txt)](https://devfloor9.github.io/engineering-playbook/llms-full.txt): 모든 문서 본문 병합 — LLM 인제스트용 (배포 시 자동 갱신)
+
+## Sections
+
+- [Getting Started](https://devfloor9.github.io/engineering-playbook/docs/intro): 플랫폼 개요 및 시작 가이드
+- [EKS Best Practices](https://devfloor9.github.io/engineering-playbook/docs/eks-best-practices): Amazon EKS 네트워킹·확장·보안·Karpenter 비용 최적화
+- [Agentic AI Platform](https://devfloor9.github.io/engineering-playbook/docs/agentic-ai-platform): EKS 기반 Agentic AI 플랫폼 설계·모델 서빙·MLOps
+- [AIDLC](https://devfloor9.github.io/engineering-playbook/docs/aidlc): AI 주도 개발 방법론 (Intent→Unit→Bolt)
+- [Hybrid Infrastructure](https://devfloor9.github.io/engineering-playbook/docs/hybrid-infrastructure): 온프레미스-클라우드 하이브리드 아키텍처
+- [Security & Governance](https://devfloor9.github.io/engineering-playbook/docs/security-governance): Zero-Trust 네트워킹·IAM·컨테이너 보안
+- [ROSA](https://devfloor9.github.io/engineering-playbook/docs/rosa): Red Hat OpenShift on AWS 설치·운영
+- [Benchmarks](https://devfloor9.github.io/engineering-playbook/docs/benchmarks): 성능 벤치마크·비용 분석·아키텍처 비교

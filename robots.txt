@@ -1,0 +1,8 @@
+# robots.txt for devfloor9.github.io
+# 전체 크롤링 허용 (SEO/GEO 전체 노출 정책)
+User-agent: *
+Allow: /
+
+# Sitemaps (Engineering Playbook — ko/en)
+Sitemap: https://devfloor9.github.io/engineering-playbook/sitemap.xml
+Sitemap: https://devfloor9.github.io/engineering-playbook/en/sitemap.xml
